@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "TesteConsumoEventHub": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
